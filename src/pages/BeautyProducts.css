@@ -1,0 +1,152 @@
+/* ===== PAGE ===== */
+.beauty-page {
+  padding: 40px 20px;
+  background: #fff;
+}
+
+/* ===== HEADER ===== */
+.beauty-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.beauty-header h1 {
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.beauty-header p {
+  color: #777;
+  margin-top: 6px;
+}
+
+/* ===== GRID ===== */
+.beauty-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+/* ===== CARD ===== */
+.beauty-card {
+  position: relative;
+  background: #fff;
+  border-radius: 6px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.beauty-card:hover {
+  transform: translateY(-4px);
+}
+
+/* ===== IMAGE ===== */
+.beauty-img {
+  width: 100%;
+  height: 320px;
+  overflow: hidden;
+}
+
+.beauty-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.beauty-card:hover img {
+  transform: scale(1.05);
+}
+
+/* ===== HEART / WISHLIST ===== */
+.wishlist-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: #fff;
+  border: none;
+  border-radius: 50%;
+  padding: 8px;
+  cursor: pointer;
+  z-index: 3;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.wishlist-btn svg {
+  font-size: 18px;
+  color: #999;
+}
+
+.wishlist-btn.filled svg {
+  color: #e91e63;
+}
+
+/* ===== INFO ===== */
+.beauty-info {
+  padding: 12px 8px;
+  text-align: center;
+}
+
+.beauty-info h3 {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+/* ===== PRICE ===== */
+.price-box {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.sale-price {
+  font-weight: 600;
+  color: #000;
+}
+
+.original-price {
+  color: #999;
+  text-decoration: line-through;
+  font-size: 13px;
+}
+
+/* ===== RESPONSIVE ===== */
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .beauty-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .beauty-img {
+    height: 280px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .beauty-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .beauty-img {
+    height: 240px;
+  }
+
+  .beauty-header h1 {
+    font-size: 22px;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .beauty-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .beauty-img {
+    height: 260px;
+  }
+}

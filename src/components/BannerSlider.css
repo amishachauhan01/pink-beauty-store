@@ -1,0 +1,46 @@
+/* ===============================
+   BANNER SLIDER RESPONSIVE FIX
+================================ */
+
+.banner-wrapper {
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Fix slick height issue */
+.banner-wrapper .slick-slider,
+.banner-wrapper .slick-list,
+.banner-wrapper .slick-track {
+  height: 100%;
+}
+
+/* Desktop */
+.banner-slide {
+  height: 420px;
+}
+
+.banner-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .banner-slide {
+    height: 340px;
+  }
+}
+
+/* Mobile (KEY FIX) */
+@media (max-width: 600px) {
+  .banner-slide {
+    height: 240px; /* fixed height so no collapse */
+  }
+
+  .banner-wrapper {
+    margin-bottom: 20px; /* ensures categories go BELOW banner */
+  }
+}

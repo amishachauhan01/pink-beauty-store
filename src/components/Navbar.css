@@ -1,0 +1,265 @@
+/* =======================
+   RESET
+======================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* =======================
+   TOP BAR
+======================= */
+.top-bar {
+  background: #000;
+  color: #fff;
+  padding: 6px 14px;
+  font-size: 13px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.top-links a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* =======================
+   NAVBAR
+======================= */
+.navbar {
+  background: #000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 20px;
+  border-bottom: 1px solid #222;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* =======================
+   LEFT
+======================= */
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 600;
+  color: #fff;
+  text-decoration: none;
+}
+
+/* MENU BUTTON */
+.menu-btn {
+  font-size: 24px;
+  cursor: pointer;
+  display: none;
+  color: #fff;
+}
+
+/* =======================
+   NAV LINKS
+======================= */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 22px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.nav-links li a:hover {
+  color: #f06292;
+}
+
+/* =======================
+   RIGHT SIDE (IMPORTANT)
+======================= */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  z-index: 1200; /* 🔥 ensures visible over menu */
+}
+
+/* =======================
+   SEARCH BOX
+======================= */
+.search-box {
+  position: relative;
+}
+
+.search-box input {
+  padding: 8px 34px 8px 12px;
+  border-radius: 20px;
+  border: 1px solid #333;
+  outline: none;
+  width: 190px;
+  font-size: 14px;
+  background: #111;
+  color: #fff;
+}
+
+.search-box input::placeholder {
+  color: #aaa;
+}
+
+.search-box svg {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #aaa;
+  font-size: 16px;
+}
+
+/* =======================
+   ICONS
+======================= */
+.cart-icon,
+.wishlist-icon {
+  position: relative;
+  font-size: 20px;
+  color: #fff;
+  text-decoration: none;
+  display: inline-flex; /* 🔥 FIX */
+  align-items: center;
+}
+
+.cart-count,
+.wishlist-count {
+  position: absolute;
+  top: -6px;
+  right: -8px;
+  background: #f06292;
+  color: #fff;
+  font-size: 11px;
+  padding: 2px 6px;
+  border-radius: 50%;
+}
+
+.filled {
+  color: #f06292;
+}
+
+/* =======================
+   SEARCH VISIBILITY
+======================= */
+.search-desktop {
+  display: block;
+}
+
+.search-mobile {
+  display: none;
+}
+
+/* =======================
+   MOBILE VIEW (🔥 MAIN FIX)
+======================= */
+@media (max-width: 768px) {
+  .menu-btn {
+    display: block;
+  }
+
+  /* MOBILE MENU */
+  .nav-links {
+    position: fixed;
+    top: 110px;
+    left: -100%;
+    width: 100%;
+    height: calc(100vh - 110px);
+    background: #000;
+    flex-direction: column;
+    gap: 20px;
+    padding: 24px;
+    transition: left 0.3s ease;
+    z-index: 900;
+  }
+
+  .nav-links.active {
+    left: 0;
+  }
+
+  /* SEARCH */
+  .search-desktop {
+    display: none;
+  }
+
+  .search-mobile {
+    display: block;
+    width: 100%;
+  }
+
+  /* 🔥 FORCE ICONS VISIBLE */
+  .nav-right {
+    position: absolute;
+    right: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex !important;
+    gap: 14px;
+    z-index: 1500;
+  }
+
+  .wishlist-icon,
+  .cart-icon {
+    display: inline-flex !important;
+    font-size: 20px;
+    color: #fff;
+  }
+}
+
+/* =======================
+   SMALL MOBILE
+======================= */
+@media (max-width: 480px) {
+  .logo {
+    font-size: 18px;
+  }
+
+  .top-bar {
+    font-size: 11px;
+    text-align: center;
+    flex-direction: column;
+    gap: 4px;
+  }
+} 
+/* =======================
+   TOP BAR LINK - MY ORDERS
+======================= */
+.top-links a.my-orders {
+  color: #fff;
+  background: #e91e51; /* stylish pink button */
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  transition: all 0.3s ease;
+}
+
+.top-links a.my-orders:hover {
+  background: #fff;
+  color: #e91e51;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}

@@ -1,0 +1,87 @@
+/* ===============================
+   HOME CATEGORIES SECTION
+================================ */
+
+.home-categories {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* ✅ 3 per row */
+  gap: 20px;
+  padding: 25px 20px;
+  margin-top: 40px;     /* ✅ banner se gap */
+  position: relative;
+  z-index: 2;           /* ✅ banner overlap fix */
+}
+
+/* ===============================
+   CATEGORY CARD
+================================ */
+
+.category-box {
+  position: relative;
+  overflow: hidden;
+  border-radius: 6px;
+  height: 260px;
+}
+
+/* Image */
+.category-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+/* Hover zoom */
+.category-box:hover img {
+  transform: scale(1.1);
+}
+
+/* ===============================
+   OVERLAY
+================================ */
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  text-align: center;
+}
+
+.overlay h3 {
+  font-size: 22px;
+  letter-spacing: 1px;
+}
+
+.overlay span {
+  margin-top: 6px;
+  font-size: 14px;
+  text-transform: uppercase;
+  border-bottom: 1px solid #fff;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+
+/* Tablet → 2 per row */
+@media (max-width: 1024px) {
+  .home-categories {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile → 1 per row */
+@media (max-width: 600px) {
+  .home-categories {
+    grid-template-columns: 1fr;
+  }
+
+  .category-box {
+    height: 220px;
+  }
+}

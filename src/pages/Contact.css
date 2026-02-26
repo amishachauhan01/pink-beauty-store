@@ -1,0 +1,105 @@
+/* Page wrapper */
+.contact-page {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+/* Heading */
+.contact-page h1 {
+  font-size: 36px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+/* Info text */
+.contact-info {
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 40px;
+}
+
+/* Form box */
+.contact-form {
+  max-width: 500px;
+  margin: 0 auto;
+  background: #fafafa;
+  padding: 30px;
+  border-radius: 6px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Inputs & textarea */
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 14px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  outline: none;
+  font-family: inherit;
+  transition: border 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #111;
+}
+
+/* Button */
+.contact-form button {
+  padding: 12px;
+  font-size: 14px;
+  font-weight: 500;
+  background: #111;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background 0.3s ease;
+}
+
+.contact-form button:hover {
+  background: #333;
+}
+
+.contact-form button:disabled {
+  background: #999;
+  cursor: not-allowed;
+}
+
+/* Success & error messages */
+.success-msg {
+  margin-top: 20px;
+  color: #1a7f37;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.error-msg {
+  margin-top: 20px;
+  color: #d93025;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .contact-page {
+    margin: 40px auto;
+  }
+
+  .contact-page h1 {
+    font-size: 28px;
+  }
+
+  .contact-form {
+    padding: 20px;
+  }
+}
